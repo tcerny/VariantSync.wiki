@@ -4,7 +4,16 @@ The documentation differentiates between the main datastructure, the view and ev
 
 ![legend of documentation pictures](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/legende.PNG)
 
-The main_datastructure stores, which 
+Abstract/ implementation
+
+deltas are changes to the files.
+patches are a group of patches.
+AMarkerinformation
+
+
+
+The main_datastructure stores (per file) mapppings of markers inside the SourceFile. The MappingManager stores these SourceFiles per ConfigurationProject. The PatchesManager stores Patches per session?, for a ConfigurationProject. The FeatureContextManager stores information related to the FeaureContext, like for example the currently selected FeatureContext. 
+![the main datastructure stores state about features, changes and markers per project.](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/mainStructure.PNG) 
 
 
 
