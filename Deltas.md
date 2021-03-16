@@ -1,7 +1,7 @@
 IDelta -> ADelta -> DefaultDelta
 IDeltaFactory -> DefaultDeltaFactory
 
-DeltaFactoryManager{ IDeltaFactory }
+DeltaFactoryManager{ List<IDeltaFactory> }
 
 
 Deltas get created in the DefaultDeltaFactory, with the help of github.difflib and HistoryStore, which stores the previous contents of a file.
