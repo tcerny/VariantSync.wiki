@@ -2,7 +2,7 @@ IDelta -> ADelta -> DefaultDelta
 
 IDeltaFactory -> DefaultDeltaFactory
 
-DeltaFactoryManager{ List<IDeltaFactory> }
+DeltaFactoryManager{ IDeltaFactory }
 
 Deltas store the changes of files. Along with Information about the File and FeatureContext.
 Deltas get created in the DefaultDeltaFactory, with the help of github.difflib and HistoryStore (which stores the previous contents of a file).
