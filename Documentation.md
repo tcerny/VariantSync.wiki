@@ -5,6 +5,8 @@ The documentation differentiates between the main datastructure, the view, event
 ![legend of documentation pictures](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/legende.PNG)
 
 
+Inside of VariantSync:
+
 
 Deltas store the changes of files.
 
@@ -14,6 +16,17 @@ Markers show where changes accured.
 Markers are matched to a line inside of a file.
 
 session start/stop for feature.
+
+Inside of Eclipse:
+
+File
+IFile.
+Project
+IProject.
+FeatureProject.
+IFeatureProject.
+
+
 
 
 
