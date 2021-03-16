@@ -24,3 +24,6 @@ The main_datastructure stores (per file) mapppings of markers inside the SourceF
 
 Change propagation:
 ![the propagation of changes troughout the project, if a file gets edited.](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/changePropagation.PNG)
+
+Patch propagation:
+![describes the propagation of a patch throughout the project](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/patchPropagation.PNG)
