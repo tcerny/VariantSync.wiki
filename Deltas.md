@@ -1,10 +1,11 @@
 IDelta -> ADelta -> DefaultDelta
 IDeltaFactory -> DefaultDeltaFactory
+
 DeltaFactoryManager{ IDeltaFactory }
 
 
 Deltas get created in the DefaultDeltaFactory, with the help of github.difflib and HistoryStore, which stores the previous contents of a file.
-DefaultDeltaFactory gets used inside of the class ResourceChangeHandler. Inside of the methods handleAdd\Change\RemoveResources. [changePropagation](https://github.com/tcerny/VariantSync/wiki/Documentation)
+DefaultDeltaFactory gets used inside of the class ResourceChangeHandler. Inside of the methods handleAdd\Change\RemoveResources. ([changePropagation](https://github.com/tcerny/VariantSync/wiki/Documentation) )
 There is one DefaultDeltaFactory per File. 
 
 
