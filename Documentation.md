@@ -15,7 +15,6 @@ A Patch is a group of changes.
 Markers show where changes accured.
 Markers are matched to a line inside of a file.
 
-session start/stop for feature.
 
 Inside of Eclipse:
 
@@ -26,6 +25,7 @@ IProject.
 FeatureProject.
 IFeatureProject.
 
+session start/stop for feature.
 
 
 
