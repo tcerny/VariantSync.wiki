@@ -2,7 +2,7 @@ IVariantSyncMarker -> AMarkerInformation
 
 IMarkerHanlder -> AMarkerHandler -> DefaultMarkerHandler
 
-CodeMappingManager -> SourceFiles -> CodeMapping -> IVariantSyncMarker
+CodeMappingManager{ SourceFiles { CodeMapping { IVariantSyncMarker } } }
 
 CodeMappingFormat
 
