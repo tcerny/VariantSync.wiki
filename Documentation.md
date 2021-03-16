@@ -19,8 +19,6 @@ Markers are matched to a line inside of a file.
 
 Inside of Eclipse:
 
-I
-
 A File in the workspace is represented by the eclipse class IFile.
 
 A Project in the workspace is reprsented by the eclipse class IProject.
