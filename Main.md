@@ -13,8 +13,11 @@ Mapppings of markers are stored inside the SourceFile, which collects all the ma
 FeatureContextManager stores FeaturContext. PatchesManager stores Patches. 
 ![the main datastructure stores state about features, changes and markers per project.](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/mainStructure.PNG) 
 
+ConfigurationProject
 
+has an IFeatureProject, which represents the currently selected Variant/Config e.g. "NotePadA.config"
 
+The ConfigurationProjectManager 
 
 
 
