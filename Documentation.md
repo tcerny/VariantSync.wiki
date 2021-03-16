@@ -7,6 +7,7 @@ The documentation differentiates between the main datastructure, the view, event
 
 Inside of VariantSync:
 
+ConfigurationProject represents a project for a Variant e.g. "NotePadA.config" and the corresponding project in the workspace.
 
 Deltas store the changes of files.
 
@@ -14,6 +15,8 @@ A Patch is a group of changes.
 
 Markers show where changes accured.
 Markers are matched to a line inside of a file.
+
+ConfigurationProject is a IFeatureProject.
 
 
 Inside of Eclipse:
