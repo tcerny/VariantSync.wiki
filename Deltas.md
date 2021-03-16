@@ -1,4 +1,5 @@
 IDelta -> ADelta -> DefaultDelta
+
 IDeltaFactory -> DefaultDeltaFactory
 
 DeltaFactoryManager{ List<IDeltaFactory> }
@@ -10,4 +11,4 @@ There is one DefaultDeltaFactory per File.
 
 
 
-Why does it inherit from an Extension Loader?
+Why does DeltaFactoryManager inherit from an Extension Loader?
