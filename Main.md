@@ -16,6 +16,7 @@ FeatureContextManager stores FeaturContext. PatchesManager stores Patches.
 ConfigurationProject:
 
 -contains an IFeatureProject, which represents the currently selected Variant/Config e.g. "NotePadA.config"
+
 -contains a List of IProjects, which are all Projectsvariants in the workspace.
 
 The ConfigurationProjectManager 
