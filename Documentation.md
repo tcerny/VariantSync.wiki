@@ -16,16 +16,16 @@ A Patch is a group of changes.
 Markers show where changes accured.
 Markers are matched to a line inside of a file.
 
-ConfigurationProject is a IFeatureProject.
-
 
 Inside of Eclipse:
 
-File
-IFile.
-Project
-IProject.
-FeatureProject.
+I
+
+A File in the workspace is represented by the eclipse class IFile.
+
+A Project in the workspace is reprsented by the eclipse class IProject.
+
+A FeatureProject from FeatureIDE is 
 IFeatureProject.
 
 session start/stop for feature.
