@@ -4,13 +4,16 @@ The documentation differentiates between the main datastructure, the view, event
 
 ![legend of documentation pictures](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/legende.PNG)
 
-Abstract/ implementation
+
+
+Deltas store the changes of files.
+
+A Patch is a group of changes.
+
+Markers show where changes accured.
 
 
 session start/stop for feature.
-deltas are changes to the files.
-patches are a group of patches.
-AMarkerinformation
 
 
 
