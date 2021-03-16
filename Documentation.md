@@ -11,7 +11,7 @@ ConfigurationProject represents a project for a Variant e.g. "NotePadA.config" a
 
 Deltas store the changes of files.
 
-A Patch is a group of changes.
+A Patch is a group of Deltas.
 
 Markers show where changes accured.
 Markers are matched to a line inside of a file.
