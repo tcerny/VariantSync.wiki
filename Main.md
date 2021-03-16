@@ -5,16 +5,6 @@ The documentation differentiates between the main datastructure, the view, event
 ![legend of documentation pictures](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/legende.PNG)
 
 
-Inside of VariantSync:
-
-ConfigurationProject represents a project for a Variant e.g. "NotePadA.config" and the corresponding project in the workspace.
-
-Deltas store the changes of files.
-
-A Patch is a group of Deltas.
-
-Markers show where changes accured.
-Markers are matched to a line inside of a file.
 
 
 Inside of Eclipse:
