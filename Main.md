@@ -28,3 +28,10 @@ The following graph demonstrates the propagation of changes inside a product var
 
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
 ![describes the propagation of a patch throughout the project](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/patchPropagation.PNG)
+
+
+
+Wichtige Fuktionen:
+...
+
+
