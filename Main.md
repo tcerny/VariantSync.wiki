@@ -1,4 +1,4 @@
-VariantSync documentation:
+![the main datastructure stores state about features, changes and markers per project.](images/mainStructure.PNG)VariantSync documentation:
 
 The documentation differentiates between the main datastructure, the view, events and interfaces (so far). The rest is blue.
 
