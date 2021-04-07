@@ -6,7 +6,7 @@ The documentation differentiates between the main datastructure, the view, event
 
 
 
-Main datastructure:
+# Main datastructure
 The main_datastructure stores information as follows.
 Mapppings of markers are stored inside the SourceFile, which collects all the mapping for a single file. The MappingManager stores these SourceFiles per ConfigurationProject, which represents a ..... The PatchesManager stores Patches per session, for a ConfigurationProject. The FeatureContextManager stores information related to the FeaureContext, like for example the currently selected FeatureContext, also for a single ConfigurationProject. ConfigurationProjectManager stores all ConfigurationProjects. VariantSyncPlugin is the activator class for the Eclipe Plugin (extends AbstractUIPlugin). It stores the ConfigurationProjectManager and propagates Events throughout the Plugin.
 
