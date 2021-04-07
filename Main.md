@@ -2,7 +2,7 @@ VariantSync documentation:
 
 The documentation differentiates between the main datastructure, the view, events and interfaces (so far). The rest is blue.
 
-![legend of documentation pictures](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/legende.PNG)
+![legend of documentation pictures](images/legende.PNG)
 
 
 
@@ -25,11 +25,11 @@ The ConfigurationProjectManager
 
 # Changes Propagation
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how Markers are created.
-![the propagation of changes troughout the project, if a file gets edited.](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/changePropagation.PNG)
+![the propagation of changes troughout the project, if a file gets edited.](images/changePropagation.PNG)
 
 # Patches Propagation
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
-![describes the propagation of a patch throughout the project](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/patchPropagation.PNG)
+![describes the propagation of a patch throughout the project](images/patchPropagation.PNG)
 
 
 
