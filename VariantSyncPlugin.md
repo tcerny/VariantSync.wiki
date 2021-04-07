@@ -1,6 +1,6 @@
-keeps track of active and non active mappingManager, featureContextManager, patchManager.
+keeps track of active and non active `MappingManager`, `FeatureContextManager`, `PatchesManager`.
 
-has static method fireEvent which gets called to propagate IVariantSyncEvents and FeatureIdeEvents.
+has static method fireEvent which gets called to propagate `IVariantSyncEvents` and `FeatureIdeEvents`.
 
-has a list of IEventListentser
-passes Events to IEventsListeners after it receives one.
+has a list of `IEventListeners`
+passes Events to `IEventsListeners` after it receives one.
