@@ -1,12 +1,26 @@
-TargetFocus
+## TargetFocus, SourceFocus, ResourceChanges
 
-SourceFocus
 
-ResourceChanges
+ResourceTree, ProjectTree, FeatureTree are all the same datastructure that stores info for these views.
 
-FeatureContext
+The Trees receive patches, process these and store the provided info.  
 
-PartAdapter (Editor):
+
+ITreeContentProvider -> ResourceChangesTreeContentProvider, SourceFocusTreeContentProvider, TargetFocusTreeContentProvider
+
+The views all have a ITreeContentProvider class. This is a necessary class that gets set by the View to provide the content
+of the Trees to the view.
+
+
+The ResourceChanges class also uses ResourceChangesColumnLabelProvider class.
+
+This class processes the deltas from the ResourceTree. It then uses the information from inside the deltas to fill the info inside the columns,
+in the ResourceChanges tab.
+
+
+## FeatureContext
+
+## PartAdapter
 PartAdapter for the editor. Creates and updates the markers of the current file of the editor
 
 
