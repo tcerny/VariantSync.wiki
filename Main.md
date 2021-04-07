@@ -37,3 +37,14 @@ Wichtige Fuktionen:
 ...
 
 
+Event system 
+
+
+Sychnronization
+
+
+
+
+
+
+
