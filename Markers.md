@@ -1,17 +1,17 @@
-IVariantSyncMarker -> AMarkerInformation
+`IVariantSyncMarker` -> `AMarkerInformation`
 
-IMarkerHanlder -> AMarkerHandler -> DefaultMarkerHandler
+`IMarkerHanlder` -> `AMarkerHandler` -> `DefaultMarkerHandler`
 
-CodeMappingManager{ SourceFiles { CodeMapping { IVariantSyncMarker } } }
+`CodeMappingManager`{ `SourceFiles` { `CodeMapping` { `IVariantSyncMarker` } } }
 
-CodeMappingFormat
+`CodeMappingFormat`
 
-MarkerUtils
+`MarkerUtils`
 
-org.eclipse.IMarker
+`org.eclipse.IMarker`
 
-Markers show where changes accured. Markers are matched to a line inside of a file.
-IVariantSYncMarker gets aggregated in CodeMappings, which gets aggregated in SourceFiles, gets aggregated in MappingManger. Demonstrated in [Main DataStructure](https://github.com/tcerny/VariantSync/wiki/Main).
-CodeMappingFormat is used to store the contents of CodeMappingManager inside of a XMl file.
-DefaultMarkerHandler is a utility class that helps to transform Deltas into Markers.
-MarkerUtils is a utility class, that helps adding eclipse.Markers to the workspace.
+Markers show where changes occured. Markers are matched to a line inside of a file.
+`IVariantSYncMarker` gets aggregated in `CodeMapping`, which gets aggregated in `SourceFile`, gets aggregated in `MappingManger`. Demonstrated in [Main DataStructure](https://github.com/tcerny/VariantSync/wiki/Main).
+`CodeMappingFormat` is used to store the contents of `CodeMappingManager` inside of a XML file.
+`DefaultMarkerHandler` is a utility class that helps to transform Deltas into Markers.
+`MarkerUtils` is a utility class, that helps adding `eclipse.Marker` to the workspace.

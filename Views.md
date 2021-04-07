@@ -32,12 +32,10 @@ The `FeatureContextManger` gives and overview of the existing `FeatureContext`.
 A `Wizard` contains one or several pages of the type `WizardPage`.
 
 
-
-
-
-
 ## `PartAdapter`
-`PartAdapter` for the editor. Creates and updates the markers of the current file of the editor
+
+`PartAdapter` for the editor. Creates and updates the `eclipse.Markers` of the current file of the editor
+
 
 
 ## Views
