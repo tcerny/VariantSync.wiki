@@ -44,5 +44,7 @@ This wiki uses the actual names of the VariantSync classes. This means classes c
 
 The class names can be entered in the search bar in the top left. Then search "In this repository" has to be selected.
 ![](images/searchBar.PNG)
+
+The results will look like this.
 ![](images/searchResult.PNG)
 
