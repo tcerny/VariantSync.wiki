@@ -1,27 +1,38 @@
-Welcome to the VariantSync wiki!
+### Welcome to the VariantSync wiki!
 
-Example use of VariantSync:
+# Example use of VariantSync:
 https://www.youtube.com/playlist?list=PLBZnGZWZgEBZ8Me6WDQGdQRg438_Z4sl_
 
 
-The following terms are important:
 
-Session:
+
+## The following terms are important:
+
+# Session:
 A session gets started when a FeatureContext get selected in the control panel and the play button gets pressed.
 
-Project:
-Usually multiple Projects are in the workspace. These reprsent the differen Variants of a project.
-VariantSync can sychnronize features between them. 
+# Project:
+Usually multiple Projects are in the workspace. These represent the different Variants of a project.
+VariantSync can synchronize features between them. 
 
-FeatureIDEProject
+# FeatureIDEProject:
 There exists a single FeatureIDEProject that is necessary to keep track of features.
 
-Views:
-The views that can be seen are the following: 
+# Views:
+The views that can be seen in the examples are the following:
+ 
+TargetFocus SourceFocus ResourceChanges, are tabs inside of the eclipse workspace. 
+
+FeatureContext, can be seen when the button with the FeatueIDE logo inside of the control panel gets pressed.
+Then a window pops up with the title Feature Context Manager.
+
+PartAdapter (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
+
+
+# Representation inside of project:
 
 A File in the workspace is represented by the eclipse class IFile.
 
-A Project in the workspace is reprsented by the eclipse class IProject.
+A Project in the workspace is represented by the eclipse class IProject.
 
-A FeatureProject from FeatureIDE is 
-IFeatureProject.
+A FeatureIDEProject  is represented by FeatureIDE as IFeatureProject.
