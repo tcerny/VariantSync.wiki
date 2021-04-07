@@ -3,8 +3,6 @@
 # Example use of VariantSync:
 https://www.youtube.com/playlist?list=PLBZnGZWZgEBZ8Me6WDQGdQRg438_Z4sl_
 
-VariantSync uses the FeatureIDE Library to represent Features inside of the different Variants.
-
 
 ## The following terms are important:
 
@@ -17,6 +15,8 @@ VariantSync can synchronize features between them.
 
 # FeatureIDEProject:
 There exists a single FeatureIDEProject that is necessary to keep track of features.
+VariantSync uses the FeatureIDE Library to represent Features inside of the different Variants.
+
 
 # Views:
 The views that can be seen in the examples are the following:
