@@ -23,9 +23,11 @@ The ConfigurationProjectManager
 
 
 
+# Changes Propagation
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how Markers are created.
 ![the propagation of changes troughout the project, if a file gets edited.](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/changePropagation.PNG)
 
+# Patches Propagation
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
 ![describes the propagation of a patch throughout the project](https://github.com/tcerny/VariantSync/blob/issue-52/doc/pictures/patchPropagation.PNG)
 
