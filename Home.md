@@ -36,3 +36,13 @@ Then a window pops up with the title Feature Context Manager.
 - A Project in the workspace is represented by the eclipse class IProject.
 
 - A FeatureIDEProject  is represented by FeatureIDE as IFeatureProject.
+
+
+# Usage of this wiki:
+
+This wiki uses the actual names of the VariantSync classes. This means classes can be searched by their names directly.
+
+The class names can be entered in the search bar in the top left. Then search "In this repository" has to be selected.
+![](images/searchBar.png)
+![](images/searchResults.png)
+
