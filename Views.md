@@ -20,6 +20,17 @@ in the ResourceChanges tab.
 
 ## FeatureContext
 
+Wizard{ WizardPage }
+FeatureContextManager{ FeatureContextManagerPage }
+FeatureContextWizard{ FeatureContextWizard }
+FeatureContextHandler
+
+FeatureContext has 
+
+
+
+
+
 ## PartAdapter
 PartAdapter for the editor. Creates and updates the markers of the current file of the editor
 
