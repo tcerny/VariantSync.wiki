@@ -31,7 +31,7 @@ PartAdapter (can not be seen directly). Creates and updates the VariantSync mark
 
 ## Representation inside of project:
 
-A File in the workspace is represented by the eclipse class IFile.
+A File in the workspace is represented by the eclipse class `IFile`.
 
 A Project in the workspace is represented by the eclipse class IProject.
 
