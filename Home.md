@@ -46,5 +46,6 @@ The class names can be entered in the search bar in the top left. Then search "I
 ![](images/searchBar.PNG)
 
 The results will look like this.
+
 ![](images/searchResult.PNG)
 
