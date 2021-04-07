@@ -37,6 +37,6 @@ PartAdapter for the editor. Creates and updates the markers of the current file 
 
 ## Views
 
-Views all implemented the 'IEventListener'.
+Views all implemented the `IEventListener`.
 
 
