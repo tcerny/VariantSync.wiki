@@ -26,13 +26,13 @@ TargetFocus SourceFocus ResourceChanges, are tabs inside of the eclipse workspac
 FeatureContext, can be seen when the button with the FeatueIDE logo inside of the control panel gets pressed.
 Then a window pops up with the title Feature Context Manager.
 
-PartAdapter (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
+[PartAdapter](https://github.com/tcerny/VariantSync/blob/seproj_ulm_2020/de.tubs.variantsync.core/src/de/tubs/variantsync/core/view/editor/PartAdapter.java) (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
 
 
 ## Representation inside of project:
 
-A File in the workspace is represented by the eclipse class `IFile`.
+- A File in the workspace is represented by the eclipse class `IFile`.
 
-A Project in the workspace is represented by the eclipse class IProject.
+- A Project in the workspace is represented by the eclipse class IProject.
 
-A FeatureIDEProject  is represented by FeatureIDE as IFeatureProject.
+- A FeatureIDEProject  is represented by FeatureIDE as IFeatureProject.
