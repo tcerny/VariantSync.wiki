@@ -25,7 +25,9 @@ FeatureContextManager{ FeatureContextManagerPage }
 FeatureContextWizard{ FeatureContextWizard }
 FeatureContextHandler
 
-FeatureContext has 
+FeatureContext has two kinds of Wizards. 
+The FeatureContextWizard is for editing, adding and removing `FeatureContext`s.
+The FeatureContextManger gives and overview of the existing `FeatureContext`s.
 
 
 
