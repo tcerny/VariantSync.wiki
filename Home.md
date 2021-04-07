@@ -43,6 +43,7 @@ Then a window pops up with the title Feature Context Manager.
 This wiki uses the actual names of the VariantSync classes. This means classes can be searched by their names directly.
 
 The class names can be entered in the search bar in the top left. Then search "In this repository" has to be selected.
+
 ![](images/searchBar.PNG)
 
 The results will look like this.
