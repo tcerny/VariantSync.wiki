@@ -39,16 +39,19 @@ A `Wizard` contains one or several pages of the type `WizardPage`.
 ## `Context`
 
 `ActiveContextHandler`
+
 Contributes the start and stop button to the menu bar. Sets `MappingManager` to active and non-active.
 
 
 `DynamicContextPopupItems`
-Enables right-click Menue in editor, called "Map selection to Feature".
+
+Contributes right-click Menue in editor, called "Map selection to Feature".
 Uses `FeatureContextManager` to receive info about the `FeatureContexts`. Add `CodeMappings` 
 via `CodeMappingHanlder`.
 
 
 `SelectContextContribution`
+
 Contributes the combobox in the menu bar for selecting the current 'FeatureContext`.
 The displayed `FeatureContexts` are taken from the `FeatureContextManager`, and a selection of `FeatureContext` sets
 the current Actual Context field in the `FeatureContextManager`;
