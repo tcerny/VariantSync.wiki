@@ -3,7 +3,7 @@
 
 `ResourceTree`, `ProjectTree`, `FeatureTree` are all the same datastructure that stores info for these views.
 
-The Trees receive patches, process these and store the provided info.  
+The Trees receive patches from the `PatchesManager`, process these and store the provided info.  
 
 
 `ITreeContentProvider` -> `ResourceChangesTreeContentProvider`, `SourceFocusTreeContentProvider`, `TargetFocusTreeContentProvider`
@@ -30,6 +30,8 @@ The `FeatureContextWizard` is for editing, adding and removing `FeatureContext`.
 The `FeatureContextManger` gives and overview of the existing `FeatureContext`.
 
 A `Wizard` contains one or several pages of the type `WizardPage`.
+
+Gets infos about Feautures from `FeatureContextManager`.
 
 
 ## `PartAdapter`
