@@ -44,7 +44,8 @@ Contributes the start and stop button to the menu bar. Sets `MappingManager` to 
 
 DynamicContextPopupItems
 Enables right-click Menue in editor, called "Map selection to Feature".
-Uses `FeatureContextManager` to receive info about 
+Uses `FeatureContextManager` to receive info about the `FeatureContexts`. Add `CodeMappings` 
+via `CodeMappingHanlder`.
 
 
 SelectContextContribution:
