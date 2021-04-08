@@ -14,6 +14,9 @@ The other important Function of the `VariatnSyncPlugin` is the propagation of Ev
 
 .getActiveWorkbenchWindow().getActivePage().getActiveEditor()
 
+VariantSyncPlugin.getDefault().getPreferenceStore()
+get last configuration.
+
 The `ConfigurationProjectManager` has a HashMap of `IFeatureProject` and `ConfiguaritionPoject`.
 Finds Variants `IProjects` for a `IFeatureProject`.
 
