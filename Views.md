@@ -34,7 +34,7 @@ A `Wizard` contains one or several pages of the type `WizardPage`.
 
 ## `PartAdapter`
 
-`PartAdapter` for the editor. Creates and updates the `eclipse.Markers` of the current file of the editor
+`PartAdapter` for the editor. Creates and updates the `eclipse.Markers` of the current file of the editor.
 
 ## `Context`
 
@@ -43,6 +43,8 @@ Contributes the start and stop button to the menu bar. Sets `MappingManager` to 
 
 
 DynamicContextPopupItems
+Enables right-click Menue in editor, called "Map selection to Feature".
+Uses `FeatureContextManager` to receive info about 
 
 
 SelectContextContribution:
