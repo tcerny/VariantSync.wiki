@@ -43,6 +43,8 @@ Event system
 Sychnronization
 
 
+VariantSync Plugin
+
 
 
 
