@@ -35,7 +35,7 @@ Then a window pops up with the title Feature Context Manager.
 
 - A Project in the workspace is represented by the eclipse class IProject.
 
-- A FeatureIDEProject  is represented by FeatureIDE as IFeatureProject.
+- A FeatureIDEProject  is represented by FeatureIDE the class as IFeatureProject.
 
 
 # Usage of this wiki:
