@@ -38,14 +38,14 @@ A `Wizard` contains one or several pages of the type `WizardPage`.
 
 ## `Context`
 
-ActiveContextHandler
-Contributes the start and stop button to the menu bar. 
+ActiveContextHandler:
+Contributes the start and stop button to the menu bar. Sets `MappingManager` to active and non-active.
 
 
 DynamicContextPopupItems
 
 
-SelectContextContribution
+SelectContextContribution:
 Contributes the combobox in the menu bar for selecting the current 'FeatureContext`.
 The displayed `FeatureContexts` are taken from the `FeatureContextManager`, and a selection of `FeatureContext` sets
 the current Actual Context field in the `FeatureContextManager`;
