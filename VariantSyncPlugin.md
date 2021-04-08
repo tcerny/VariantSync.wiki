@@ -1,4 +1,13 @@
-keeps track of active and non active `MappingManager`, `FeatureContextManager`, `PatchesManager`.
+Is a central static Class that gets called throughout the Project, to receive and update Information.
+It has multiple Mechanisms to do so.
+
+One important aspect of the `VariatnSyncPlugin` is, that it gives access to the maindatastructure elements
+of the current `ConfigurationProject`. These are the `MappingManager`, `FeatureContextManager`, `PatchesManager`.
+
+
+
+The
+a
 
 has static method fireEvent which gets called to propagate `IVariantSyncEvents` and `FeatureIdeEvents`.
 
