@@ -4,3 +4,5 @@ has static method fireEvent which gets called to propagate `IVariantSyncEvents` 
 
 has a list of `IEventListeners`
 passes Events to `IEventsListeners` after it receives one.
+
+.getActiveWorkbenchWindow().getActivePage().getActiveEditor()
