@@ -6,12 +6,12 @@ of the current `ConfigurationProject`. These are the `MappingManager`, `FeatureC
 
 
 
-The
-a
-
-has static method fireEvent which gets called to propagate `IVariantSyncEvents` and `FeatureIdeEvents`.
+The other important Function of the `VariatnSyncPlugin` is the propagation of Events throughout the project.
 
 has a list of `IEventListeners`
 passes Events to `IEventsListeners` after it receives one.
+
+has static method fireEvent which gets called to propagate `IVariantSyncEvents` and `FeatureIdeEvents`.
+
 
 .getActiveWorkbenchWindow().getActivePage().getActiveEditor()
