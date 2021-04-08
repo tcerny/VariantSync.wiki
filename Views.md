@@ -36,7 +36,7 @@ A `Wizard` contains one or several pages of the type `WizardPage`.
 
 `PartAdapter` for the editor. Creates and updates the `eclipse.Markers` of the current file of the editor.
 
-## `Context`
+## `view.Context`
 
 `ActiveContextHandler`
 
@@ -60,5 +60,4 @@ the current Actual Context field in the `FeatureContextManager`;
 ## Views
 
 Views all implement the `IEventListener`.
-
 
