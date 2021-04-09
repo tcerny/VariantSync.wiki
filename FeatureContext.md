@@ -2,8 +2,15 @@
 
 `FeatureContext`
 
-import de.ovgu.featureide.fm.core.base.IFeature;
-import de.ovgu.featureide.fm.core.base.IFeatureModel;
 
-`FeatureContext`and `FeatureContextManager` are important troughout the Project to differentiate between features.
-`FeatureContexs` get created in the `FeatureContextWizard` view.
+FeatureIDE:
+
+`IFeatureProject`{ `IFeatureModel`{ `IFeature` } }
+`FeatureColor`
+
+`FeatureContext`and `FeatureContextManager` are important throughout the Project to differentiate between features.
+`FeatureContexs` get created in the `FeatureContextWizard` view. To do so, there is a List of Features in the Wizard.
+These Features (`IFeature`) come from the FeatureIDE Library. They are from the `IFeatureModel` inside of the `IFeatureProject`.
+A `FeatureContext` then stores the name of the feature and a chosen `FeatureColor`. The `FeatureContexts` get stored in `FeatureContextManager`.
+
+ 
