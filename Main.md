@@ -61,6 +61,12 @@ The Synchronization between Variants happens inside the view classes `TargetFocu
 
 `ResourceCompareInput` is a UI Element for merging two text files. It pop us when the the synchronize button in `TargetFocus` or `SourceFocus` gets pressed but no automatic merging is possible.
 
+## Storage in XML
+
+The classes `MappingManager`, `PatchesManager`, `FeatureContextManager`, `ConfigurationProject` of the Main Datastructure get stored inside of XML files. 
+This is necessary to store Markers and FeatureContext, even after Eclipse has been closed.
+To do so, they all implement the `ISaveableManager`.
+
 
 
 
@@ -71,7 +77,6 @@ Wichtige Fuktionen:
 Event system 
 
 
-Storage in XML
 
 
 
