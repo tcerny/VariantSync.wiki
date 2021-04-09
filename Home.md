@@ -21,12 +21,17 @@ VariantSync uses the FeatureIDE Library to represent Features inside of the diff
 ### Views:
 The views that can be seen in the examples are the following:
  
-TargetFocus SourceFocus ResourceChanges, are tabs inside of the eclipse workspace. 
+TargetFocus, SourceFocus ResourceChanges, are tabs inside of the eclipse workspace. 
 
 FeatureContext, can be seen when the button with the FeatueIDE logo inside of the control panel gets pressed.
 Then a window pops up with the title Feature Context Manager.
 
-[PartAdapter](https://github.com/tcerny/VariantSync/blob/seproj_ulm_2020/de.tubs.variantsync.core/src/de/tubs/variantsync/core/view/editor/PartAdapter.java) (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
+PartAdapter (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
+
+The classes inside of the `view.Context` package do the following.
+The `ActiveContextHandler` creates the start/stop button in the control plane.
+The `SelectContextContribution` creates the combobox for selecting features in the control plane.
+The `DynamicContextPopupItems` creates the ability to map features with a right click option.
 
 
 ## Representation inside of project:
