@@ -65,7 +65,7 @@ The Synchronization between Variants happens inside the view classes `TargetFocu
 
 The classes `MappingManager`, `PatchesManager`, `FeatureContextManager`, `ConfigurationProject` of the Main Datastructure get stored inside of XML files. 
 This is necessary to store Data like Markers and FeatureContext, even after Eclipse has been closed.
-To do so, they all implement the `ISaveableManager`. XML operation are done by the `CodeMappingFormat`,`PatchFormat` and `FeatureContextFormat`, they all extend the `AXMLFormat` class from FeatureIDE. `XMLFormatHelper` is  helper class.
+To do so, they all implement the `ISaveableManager`. XML operation are done by the `CodeMappingFormat`,`PatchFormat` and `FeatureContextFormat`, they all extend the `AXMLFormat` class from FeatureIDE. `XMLFormatHelper` is a helper class.
 
 
 
