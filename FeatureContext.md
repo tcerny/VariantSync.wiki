@@ -5,7 +5,7 @@
 
 FeatureIDE
 `IFeatureProject`{ `IFeatureModel`{ `IFeature` } }
-`FeatureColor`
+,`FeatureColor`
 
 `FeatureContext`and `FeatureContextManager` are important throughout the Project to differentiate between features.
 `FeatureContexs` get created in the `FeatureContextWizard` view. To do so, there is a List of Features in the Wizard.
