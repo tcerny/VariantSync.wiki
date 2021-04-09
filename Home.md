@@ -7,7 +7,7 @@ https://www.youtube.com/playlist?list=PLBZnGZWZgEBZ8Me6WDQGdQRg438_Z4sl_
 ## The following terms are important:
 
 ### Session:
-A session gets started when a Feature get selected in the control panel and the play button gets pressed.
+A session gets started when a Feature gets selected in the control panel and the play button gets pressed.
 
 ### Project:
 Usually multiple Projects are in the workspace. These represent the different Variants of a project.
