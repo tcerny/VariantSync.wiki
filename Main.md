@@ -45,6 +45,8 @@ Event system
 
 Sychnronization
 
+Storage in XML
+
 
 
 
