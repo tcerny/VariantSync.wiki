@@ -1,5 +1,6 @@
 ## `ResourceTree`, `ProjectTree`, `FeatureTree`
 
+`Tree`{ `TreeNode` }
 
 `ResourceTree`, `ProjectTree`, `FeatureTree` are all the same datastructure that stores info for these views.
 
