@@ -1,4 +1,4 @@
-## `ResourceTree`, `ProjectTree`, `FeatureTree`
+## `targetfocus`, `sourcefocus`, `resourcechanges`
 
 `Tree`{ `TreeNode` }
 
