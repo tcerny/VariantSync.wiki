@@ -8,6 +8,8 @@ The documentation differentiates between the main datastructure, the view, event
 
 # Main datastructure
 
+`IPatch`, `IDelta`, `IVariantSyncMarker`
+
 `VariantSyncPlugin` is the activator class for the Eclipse Plugin (extends `AbstractUIPlugin`). It is a central class, that provides access to the
 main datastructure (seen below), Eclipse UI elements and propagates events. More info in `VariantSyncPlugin` page.
 The `ConfigurationProjectManager` creates and stores `ConfigurationProjects`.
