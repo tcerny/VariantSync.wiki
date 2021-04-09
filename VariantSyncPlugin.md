@@ -21,7 +21,7 @@ The `ConfigurationProjectManager` has a HashMap of `IFeatureProject` and `Config
 Finds Variants `IProjects` for a `IFeatureProject`.
 
 `ConfiguaritionPoject` represents a `IFeatureProject`, but adds additional Information.
-`ConfiguaritionPoject` has a List of `IProjects` and a `IFeatureProject`.
+`ConfiguaritionPoject` has a List of `IProjects` and a single `IFeatureProject`.
 
 Knows the active, currenly selected, `IFeatureProject`\`ConfiguaritionPoject`.
 
