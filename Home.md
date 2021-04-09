@@ -48,6 +48,8 @@ The `DynamicContextPopupItems` creates the ability to map features with a right 
 - A FeatureIDEProject  is represented by FeatureIDE the class as IFeatureProject.
 
 
+The page Main should be read next.
+
 # Usage of this wiki:
 
 This wiki uses the actual names of the VariantSync classes. This means classes can be searched by their names directly.
