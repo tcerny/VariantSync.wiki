@@ -6,6 +6,8 @@ https://www.youtube.com/playlist?list=PLBZnGZWZgEBZ8Me6WDQGdQRg438_Z4sl_
 
 ## The following terms are important:
 
+Variant, Marker.
+
 ### Session:
 A session gets started when a Feature gets selected in the control panel and the play button gets pressed.
 
