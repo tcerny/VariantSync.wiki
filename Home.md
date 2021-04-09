@@ -28,7 +28,8 @@ Then a window pops up with the title Feature Context Manager.
 
 PartAdapter (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
 
-The classes inside of the `view.Context` package do the following.
+Inside of the `view.Context` package :
+
 The `ActiveContextHandler` creates the start/stop button in the control plane.
 The `SelectContextContribution` creates the combobox for selecting features in the control plane.
 The `DynamicContextPopupItems` creates the ability to map features with a right click option.
