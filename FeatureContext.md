@@ -3,8 +3,7 @@
 `FeatureContext`
 
 
-FeatureIDE:
-
+FeatureIDE
 `IFeatureProject`{ `IFeatureModel`{ `IFeature` } }
 `FeatureColor`
 
