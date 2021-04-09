@@ -1,5 +1,7 @@
 # Welcome to the VariantSync wiki!
 
+The page Main should be read after this page.
+
 ## Example use of VariantSync:
 https://www.youtube.com/playlist?list=PLBZnGZWZgEBZ8Me6WDQGdQRg438_Z4sl_
 
@@ -59,5 +61,3 @@ The class names can be entered in the search bar in the top left. Then search "I
 The results will look like this.
 
 ![](images/searchResult.PNG)
-
-The page Main should be read next.
