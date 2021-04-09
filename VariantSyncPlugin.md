@@ -19,7 +19,7 @@ And handles other UI related task like connecting the `PartAdapter` to the Workb
 
 Another important class closely connected to the `VariantSyncPlugin` is `ConfigurationProjectManager`.
 
-Does initial task of searching through workspace, to find the FeatureIDEproject and the product variants (`IProject`).
+The `ConfigurationProjectManager` does the initial task of searching through the workspace, to find the FeatureIDEproject(`IFeatureProject`) and the product variants (`IProject`).
 Then it creates a `ConfiguaritionPoject` and stores it in a HashMap, which relates `IFeatureProject` and `ConfiguaritionPoject`.
 `ConfiguaritionPoject` stores a single `IFeatureProject` and a List of `IProjects`.
 
