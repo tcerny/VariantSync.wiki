@@ -13,7 +13,8 @@ main datastructure (seen below), Eclipse UI elements and propagates events. More
 The `ConfigurationProjectManager` creates and stores `ConfigurationProjects`.
 A `ConfigurationProject` represents a current Workspace it has a single `IFeatureProject` and multiple `IProjects`. Representing the a FeatureIDEProject and the mutiple product variants.
 A `ConfigurationProject` has three important classes for storage ( `MappingManager`, `PatchesManager`, `FeatureContextManager`).
-The `MappingManager` stores changes that have been applied to the files of a project variant. This information is important for creating and keeping track of the Eclipse Markers inside of the editor. 
+The `MappingManager` stores changes that have been applied to the files of a project variant. This information is important for creating and keeping track of the Eclipse Markers inside of the editor. `SourceFile` stores `CodeMappings` for a single file.  A `CodeMappings` stores the lines of code affected and `AMarkerInformation`. `AMarkerInformation` stores the Information needed for representing a Eclipse Marker.
+`FeatureContextManager` is responsible for keeping track of `FeatureContexts`.   `FeatureContexts` store the names features from the FeatureIDEProject and the corrsponding Highlighter Color chosen in the FeatureContextWizard. 
 
 
 The main_datastructure stores information as follows.
