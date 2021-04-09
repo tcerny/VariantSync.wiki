@@ -14,19 +14,14 @@ An other important Function of the `VariatnSyncPlugin` is the propagation of Eve
 `VariatnSyncPlugin` then passes the Events to `IEventsListeners` after it receives one.
 
 
-`VariatnSyncPlugin`  provides an interface to access the eclipse `ITextEditor`, `IWorkbenchWindow` and `Shell`.
+`VariatnSyncPlugin` provides an interface to access the eclipse `ITextEditor`, `IWorkbenchWindow` and `Shell`.
 And handles other UI related task like connecting the `PartAdapter` to the Workbench.
 
-Another importatn class closely connected to the `VariantSyncPlugin` is `ConfigurationProjectManager`.
+Another important class closely connected to the `VariantSyncPlugin` is `ConfigurationProjectManager`.
 
-
-
-The `ConfigurationProjectManager` has a HashMap of `IFeatureProject` and `ConfiguaritionPoject`.
-Finds Variants `IProjects` for a `IFeatureProject`.
-
-Does initial task of searching through workspace, to find the FeatureIDEproject and the product variants.
-
-Knows the active, currenly selected, `IFeatureProject`\`ConfiguaritionPoject`.
+Does initial task of searching through workspace, to find the FeatureIDEproject and the product variants (`IProject`).
+Then it creates a `ConfiguaritionPoject` and stores it in a HashMap, which relates `IFeatureProject` and `ConfiguaritionPoject`.
+`ConfiguaritionPoject` stores a single `IFeatureProject` and a List of `IProjects`.
 
 
 
