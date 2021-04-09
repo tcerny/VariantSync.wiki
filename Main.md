@@ -8,7 +8,8 @@ The documentation differentiates between the main datastructure, the view, event
 
 # Main datastructure
 
-
+`VariantSyncPlugin` is the activator class for the Eclipse Plugin (extends `AbstractUIPlugin`). It is a central class, that provides access to the
+main datastructure (seen below), propagates events and . More info in  [VariantSyncPlugin](VariantSyncPlugin.md)
 
 
 The main_datastructure stores information as follows.
