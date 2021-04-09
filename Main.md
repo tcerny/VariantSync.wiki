@@ -53,7 +53,16 @@ The following graph demonstrates the propagation of changes inside a product var
 
 ## Synchronization
 
-The synchronization between Variants happens inside the view classes `targetfocus`, `sourcefocus`, `resourcechanges` and with the help of `TargetsCalculator`, `SynchronizationHandler`, `ResourceCompareInput`
+The synchronization between Variants happens inside the view classes `TargetFocus`, `SourceFocus`, `ResourceChanges` and with the help of the classes `TargetsCalculator`, `SynchronizationHandler`, `ResourceCompareInput`, which are from inside the package `syncronization`. The Tree classes in the View provide the Deltas relevant for the operations.
+
+`TargetsCalculator` is a utility class that calculates to which other Variants a feature should be synchronized. It uses `VariantSyncPlugin` to get info about Projects and the currently selected Configuration for the FeatureIDEProject, to determine which Features should be synchronized. It uses the `DefaultDeltaFactory` to determine if a Delta is automatically synchronizable or not. `TargetsCalculator` is needed in the `ResourceChanges` view. 
+
+`SynchronizationHandler` is responsible for synchronizing Deltas to another Variant (`IProject`). If automatic synchronization is possible this is performed with the help of the appylDelta function in `DefaultDeltaFactory`. If not, manual Synchronization has to be performed, this is done with the help of `ResourceCompareInput`. The `SynchronizationHandler` get called, when the Synchronization Button inside of the `TargetFocus` or `SourceFocus` get clicked.
+
+`ResourceCompareInput` is a UI Element for merging two text files. It pop us when the the synchronize button in `TargetFocus` or `SourceFocus` gets pressed but no automatic merging is possible.
+
+
+
 
 Wichtige Fuktionen:
 ...
