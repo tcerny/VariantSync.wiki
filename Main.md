@@ -51,7 +51,9 @@ Markers also get created manually inside of `DynamicContextPopupItems`.
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
 ![describes the propagation of a patch throughout the project](images/patchPropagation.PNG)
 
+## Synchronization
 
+The synchronization between Variants happens inside the view classes `targetfocus`, `sourcefocus`, `resourcechanges` and with the help of `TargetsCalculator`, `SynchronizationHandler`, `ResourceCompareInput`
 
 Wichtige Fuktionen:
 ...
