@@ -24,6 +24,14 @@ Finds Variants `IProjects` for a `IFeatureProject`.
 
 Knows the active, currenly selected, `IFeatureProject`\`ConfiguaritionPoject`.
 
+ConfigurationProject:
+
+-contains an IFeatureProject, which represents the currently selected Variant/Config e.g. "NotePadA.config"
+
+-contains a List of IProject, which are all Project Variants in the workspace.
+
+The ConfigurationProjectManager
+
 
 
 
