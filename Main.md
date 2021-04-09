@@ -45,6 +45,7 @@ Markers also get created manually inside of `DynamicContextPopupItems`.
 `PatchesManager`,`VariantSyncEvent`, `VariantSyncPlugin`, `IEventListener`
 
 `ResourceTree`,`FeatureTree`,`ProjectTree`
+
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
 ![describes the propagation of a patch throughout the project](images/patchPropagation.PNG)
 
