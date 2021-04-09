@@ -28,7 +28,7 @@ If a class gets accessed through a interface, a interface class is next to the a
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how Markers are created.
 ![the propagation of changes troughout the project, if a file gets edited.](images/changePropagation.PNG)
 
-Markers also get created manually inside of DynamicContextPopupItems.
+Markers also get created manually inside of `DynamicContextPopupItems`.
 
 # Patches Propagation
 The following graph demonstrates the propagation of changes inside a product variant. This graph focuses on how patches get created and moved to the view.
