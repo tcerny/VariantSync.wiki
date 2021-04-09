@@ -53,7 +53,7 @@ The following graph demonstrates the propagation of changes inside a product var
 
 ## Synchronization
 
-The synchronization between Variants happens inside the view classes `TargetFocus`, `SourceFocus`, `ResourceChanges` and with the help of the classes `TargetsCalculator`, `SynchronizationHandler`, `ResourceCompareInput`, which are from inside the package `syncronization`. The Tree classes in the View provide the Deltas relevant for the operations.
+The synchronization between Variants happens inside the view classes `TargetFocus`, `SourceFocus`, `ResourceChanges` and with the help of the classes `TargetsCalculator`, `SynchronizationHandler`, `ResourceCompareInput`, which are from inside the package `syncronization`. The Tree classes in the View provide the Deltas relevant for the operations. `VariantSyncPlugin` is also necessary to get additional information about FeatureIDE Configurations and the project structure.
 
 `TargetsCalculator` is a utility class that calculates to which other Variants a feature should be synchronized. It uses `VariantSyncPlugin` to get info about Projects and the currently selected Configuration for the FeatureIDEProject, to determine which Features should be synchronized. It uses the `DefaultDeltaFactory` to determine if a Delta is automatically synchronizable or not. `TargetsCalculator` is needed in the `ResourceChanges` view. 
 
@@ -70,8 +70,6 @@ Wichtige Fuktionen:
 
 Event system 
 
-
-Sychnronization
 
 Storage in XML
 
