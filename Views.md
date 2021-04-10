@@ -56,7 +56,7 @@ via `CodeMappingHanlder`.
 
 `SelectContextContribution`
 
-Contributes the combobox in the menu bar for selecting the current 'FeatureContext`.
+Contributes the combobox in the menu bar for selecting the current `FeatureContext`.
 The displayed `FeatureContexts` are taken from the `FeatureContextManager`, and a selection of `FeatureContext` sets
 the current Actual Context field in the `FeatureContextManager`;
 
