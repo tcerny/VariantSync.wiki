@@ -69,6 +69,8 @@ To do so, they all implement the `ISaveableManager`. XML operation are done by t
 
 ## Event System
 
+`IVariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
+
 
 
 Wichtige Fuktionen:
