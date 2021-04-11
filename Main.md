@@ -69,7 +69,12 @@ To do so, they all implement the `ISaveableManager`. XML operation are done by t
 
 ## Event System
 
-`IVariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
+`VariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
+
+The mechanism to propagate VariantSyncEvents works as follows.
+`VariantSyncPlugin` has a List of `IEventListeners` and a static method fireEvent(VariantSyncEvent event).
+A class can create a VariantSyncEvent element, containing the itself, an EventType and two Objects relevant to the Event.
+Then 
 
 
 
