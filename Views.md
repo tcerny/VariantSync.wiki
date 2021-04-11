@@ -1,4 +1,4 @@
-## `targetfocus`, `sourcefocus`, `resourcechanges`
+## TargetFocus, SourceFocus, ResourceChanges
 
 `Tree`{ `TreeNode` }
 
@@ -35,12 +35,12 @@ A `Wizard` contains one or several pages of the type `WizardPage`.
 Gets infos about Feautures from `FeatureContextManager`.
 
 
-## `PartAdapter`
+## PartAdapter
 
 `PartAdapter` for the editor. Creates and updates the `eclipse.Markers` of the current file of the editor.
 Uses information from the `MappingManager` and the `MarkerUtils` class to do so.
 
-## `view.Context`
+## view.Context
 
 `ActiveContextHandler`
 
