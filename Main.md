@@ -69,7 +69,7 @@ To do so, they all implement the `ISaveableManager`. XML operation are done by t
 
 ## Event System
 
-`VariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
+`IEventManager` -> `VariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
 
 Events can be differentiated into three types.
 
