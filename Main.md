@@ -67,13 +67,13 @@ The classes `MappingManager`, `PatchesManager`, `FeatureContextManager`, `Config
 This is necessary to store Data like Markers and FeatureContext, even after Eclipse has been closed.
 To do so, they all implement the `ISaveableManager`. XML operation are done by the `CodeMappingFormat`,`PatchFormat` and `FeatureContextFormat`, they all extend the `AXMLFormat` class from FeatureIDE. `XMLFormatHelper` is a helper class.
 
+## Event System
+
 
 
 Wichtige Fuktionen:
 ...
 
-
-Event system 
 
 
 
