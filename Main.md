@@ -71,10 +71,20 @@ To do so, they all implement the `ISaveableManager`. XML operation are done by t
 
 `VariantSyncPlugin`, `VariantSyncEvent`, `FeatureIDEEvent`, `IEventListener`, `de.ovgu.featureide.fm.core.base.event.IEventListener`
 
+
+
 The mechanism to propagate VariantSyncEvents works as follows.
-`VariantSyncPlugin` has a List of `IEventListeners` and a static method fireEvent(VariantSyncEvent event).
-A class can create a VariantSyncEvent element, containing the itself, an EventType and two Objects relevant to the Event.
-Then 
+`VariantSyncPlugin` has a List of `IEventListeners` and a method fireEvent(VariantSyncEvent event).
+A class can create a VariantSyncEvent element, containing a reference to itself, an EventType and two Objects relevant to the Event.
+Then fireEvent gets called which propagates the Event to all the classes that implement `IEventListener`.
+So `VariantSyncPlugin` functions as a central class which Broadcast all of the `VariantSyncEvents`.
+What Type of Event gets fire and listened for by which class can be viewed in the Event Page. 
+
+`FeatureIDEEvents` only gets processed in the `ConfigurationProjectManager`, since it implements the FeatureIDE EventListener.
+
+Workspace Events get processed.
+
+
 
 
 
