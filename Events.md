@@ -42,7 +42,6 @@
 | PATCH_CHANGED                   | targetfocus                          | widgetSelected | targetfocus                 | updateTreeViewer                |
 | PATCH_CHANGED                   | targetfocus                          | widgetSelected | sourcefocus                 | updateTreeViewer/updateTargets  |
 | PATCH_CHANGED                   | targetfocus                          | widgetSelected | PartAdapter                  | updateEditorMarkers |
-
 | PATCH_CHANGED                   | sourcefocus        | widgetSelected | resourcechanges             | updateTreeViewer                |
 | PATCH_CHANGED                   | sourcefocus        | widgetSelected | targetfocus                 | updateTreeViewer                |
 | PATCH_CHANGED                   | sourcefocus        | widgetSelected | sourcefocus                 | updateTreeViewer/updateTargets  |
