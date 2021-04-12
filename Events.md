@@ -29,8 +29,11 @@
 | CONTEXT_RECORDING_START      | MappingManager              | setActive                          | -                           | -                               |
 | PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | resourcechanges             | updateTreeViewer                |
 | PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | targetfocus                 | updateTreeViewer                |
-| PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | sourcefocus                 | updateTreeViewer/updateTargets  |
-
+| PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | sourcefocus          |updateTreeViewer/updateTargets  |
+| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | resourcechanges             | updateTreeViewer                |
+| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
+| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
+| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | PartAdapter                  | updateEditorMarkers |
 
 The following is a list of `VariantSyncEvents`:
 
