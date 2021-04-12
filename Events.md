@@ -32,7 +32,7 @@
 | PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | sourcefocus          |updateTreeViewer/updateTargets  |
 | PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | resourcechanges             | updateTreeViewer                |
 | PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
-| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
+| PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | sourcefocus                 | updateTreeViewer/updateTargets  |
 | PATCH_ADDED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | PartAdapter                  | updateEditorMarkers |
 
 The following is a list of `VariantSyncEvents`:
