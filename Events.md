@@ -30,7 +30,9 @@
 |                              |                             |                                    |                             |                                 |
 |                              |                             |                                    |                             |                                 |
 |                              |                             |                                    |                             |                                 |
-
+| PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | resourcechanges             | updateTreeViewer                |
+| PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | targetfocus                 | updateTreeViewer                |
+| PATCH_CLOSED                  | PatchesManager               | closeActualPatch                    | sourcefocus                 | updateTreeViewer/updateTargets  |
 
 
 The following is a list of `VariantSyncEvents`:
