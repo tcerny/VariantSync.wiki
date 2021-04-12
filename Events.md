@@ -24,7 +24,7 @@
 | CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | sourcefocus                 | updateTreeViewer/updateTargets  |
 | INITALIZED                   | ConfigurationProjectManager | initalize                          | resourcechanges             | updateTreeViewer                |
 | INITALIZED                   | ConfigurationProjectManager | initalize                          | targetfocus                 | updateTreeViewer                |
-| INITALIZED                   | ConfigurationProjectManager | initalize                          | targetfocus                 | updateTreeViewer                |
+| INITALIZED                   | ConfigurationProjectManager | initalize                          | sourcefocus                 | updateTreeViewer/updateTargets  |
 | CONTEXT_RECORDING_STOP       | MappingManager              | setActive                          | PatchesManager              | closeActualPatch                |
 | CONTEXT_RECORDING_START      | MappingManager              | setActive                          | -                           | -                               |
 |                              |                             |                                    |                             |                                 |
