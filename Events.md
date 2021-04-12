@@ -38,6 +38,8 @@
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | sourcefocus                 | updateTreeViewer/updateTargets  |
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | PartAdapter                  | updateEditorMarkers |
+| PATCH_ADDED                   | targetfocus                  | widgetSelected                      | *                            | *                   |
+| PATCH_ADDED                   | sourcefocus                  | widgetSelected                      | *                            | *                   |
 
 The following is a list of `VariantSyncEvents`:
 
