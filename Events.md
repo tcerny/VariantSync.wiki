@@ -38,8 +38,15 @@
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | targetfocus                 | updateTreeViewer                |
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | sourcefocus                 | updateTreeViewer/updateTargets  |
 | PATCH_CHANGED                   | ResourceChangeVisitor        | handleAdded/Removed/ChangedResource | PartAdapter                  | updateEditorMarkers |
-| PATCH_CHANGED                   | targetfocus                  | widgetSelected                      | *                            | *                   |
-| PATCH_CHANGED                   | sourcefocus                  | widgetSelected                      | *                            | *                   |
+| PATCH_CHANGED                   | targetfocus                          | widgetSelected | resourcechanges             | updateTreeViewer                |
+| PATCH_CHANGED                   | targetfocus                          | widgetSelected | targetfocus                 | updateTreeViewer                |
+| PATCH_CHANGED                   | targetfocus                          | widgetSelected | sourcefocus                 | updateTreeViewer/updateTargets  |
+| PATCH_CHANGED                   | targetfocus                          | widgetSelected | PartAdapter                  | updateEditorMarkers |
+
+| PATCH_CHANGED                   | sourcefocus        | widgetSelected | resourcechanges             | updateTreeViewer                |
+| PATCH_CHANGED                   | sourcefocus        | widgetSelected | targetfocus                 | updateTreeViewer                |
+| PATCH_CHANGED                   | sourcefocus        | widgetSelected | sourcefocus                 | updateTreeViewer/updateTargets  |
+| PATCH_CHANGED                   | sourcefocus        | widgetSelected | PartAdapter                  | updateEditorMarkers            |
 
 The following is a list of `VariantSyncEvents`:
 
