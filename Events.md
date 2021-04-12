@@ -1,6 +1,35 @@
-`AManager`
-
-EventType.CHANGED:
+| EventType                    | Sender                      | function                           | Receiver                    | triggered function              |
+|------------------------------|-----------------------------|------------------------------------|-----------------------------|---------------------------------|
+| CONFIGURATIONPROJECT_SET     | ConfigurationProject        | setFeatureProject                  | ConfigurationProjectManager | -                               |
+| CONFIGURATIONPROJECT_SET     | ConfigurationProject        | setFeatureProject                  | DynamicContextPopupItems    | update                          |
+| CONFIGURATIONPROJECT_SET     | ConfigurationProject        | setFeatureProject                  | SelectContextContribution   | updateCCombo                    |
+| CONFIGURATIONPROJECT_SET     | ConfigurationProject        | setFeatureProject                  | PartAdapter                 | updateEditorMarkers             |
+| CONTEXT_CHANGED              | FeatureContextManager       | getActual\setActual                | PatchesManager              | closeActualPatch                |
+| CONTEXT_CHANGED              | FeatureContextManager       | getActual\setActual                | PatchesManager              | closeActualPatch                |
+| CONTEXT_CHANGED              | FeatureContextManager       | getActual\setActual                | sourcefocus                 | updateTreeViewer\updateTargets  |
+| CONTEXT_CHANGED              | FeatureContextManager       | getActual\setActual                | targetfocus                 | updateTreeViewer                |
+| CONTEXT_CHANGED              | FeatureContextManager       | getActual\setActual                | targetfocus                 | updateTreeViewer                |
+| FEATURECONTEXT_ADDED         | FeatureContextManager       | importFeaturesFromModel/addContext | SelectContextContribution   | updateCCombo                    |
+| FEATURECONTEXT_ADDED         | FeatureContextManager       | importFeaturesFromModel/addContext | DynamicContextPopupItems    | update                          |
+| FEATURECONTEXT_ADDED         | FeatureContextManager       | importFeaturesFromModel/addContext | featurecontext              | updateEditorMarkers             |
+| FEATURECONTEXT_ADDED         | FeatureContextManager       | importFeaturesFromModel/addContext | sourcefocus                 | new ComboBoxSelectionDispatcher |
+| FEATURECONTEXT_ADDED         | FeatureContextManager       | importFeaturesFromModel/addContext | sourcefocus                 | new ComboBoxSelectionDispatcher |
+| FEATURECONTEXT_CHANGED       | FeatureContextManager       | setContext                         | SelectContextContribution   | updateCCombo                    |
+| FEATURECONTEXT_CHANGED       | FeatureContextManager       | setContext                         | PartAdapter                 | updateEditorMarkers             |
+| FEATURECONTEXT_CHANGED       | FeatureContextManager       | setContext                         | PartAdapter                 | updateEditorMarkers             |
+| CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | SelectContextContribution   | updateCCombo                    |
+| CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | resourcechanges             | updateTreeViewer                |
+| CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | PartAdapter                 | updateEditorMarkers             |
+| CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | resourcechanges             | updateTreeViewer                |
+| CONFIGURATIONPROJECT_CHANGED | ConfigurationProjectManager | initalize/getConfigurationProject  | sourcefocus                 | updateTreeViewer/updateTargets  |
+| INITALIZED                   | ConfigurationProjectManager | initalize                          | resourcechanges             | updateTreeViewer                |
+| INITALIZED                   | ConfigurationProjectManager | initalize                          | targetfocus                 | updateTreeViewer                |
+| INITALIZED                   | ConfigurationProjectManager | initalize                          | targetfocus                 | updateTreeViewer                |
+| CONTEXT_RECORDING_STOP       | MappingManager              | setActive                          | PatchesManager              | closeActualPatch                |
+| CONTEXT_RECORDING_START      | MappingManager              | setActive                          | -                           | -                               |
+|                              |                             |                                    |                             |                                 |
+|                              |                             |                                    |                             |                                 |
+|                              |                             |                                    |                             |                                 |
 
 
 
