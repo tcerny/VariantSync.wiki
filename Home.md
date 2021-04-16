@@ -52,6 +52,7 @@ The `DynamicContextPopupItems` creates the ability to map features with a right 
 # Build this project
 
 You should build the project using the `./vsBuild.sh` script.
+And refresh your workspace after.
 To get more information go to the page maven in this wiki.
 
 # Usage of this wiki:
