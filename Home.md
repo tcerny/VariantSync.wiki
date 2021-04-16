@@ -49,6 +49,10 @@ The `DynamicContextPopupItems` creates the ability to map features with a right 
 
 - A FeatureIDEProject  is represented by FeatureIDE the class as IFeatureProject.
 
+# Build this project
+
+you should build the project using the `./vsBuild.sh` script.
+To get more information go to the maven page.
 
 # Usage of this wiki:
 
