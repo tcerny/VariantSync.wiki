@@ -1,11 +1,3 @@
-VariantSyncComposer
-
-AddVariantNature
-CreateVariantProject
-VariantNature
- 
-
-
 `PerspectiveFactory`:
 
 Provides the variantsync perspective settings. Used inside UI eclipse class `WorkbenchPage`.
@@ -27,3 +19,16 @@ Also helper class for creating HistoryFiles used in `HistoryStore` and `DefaultD
 Provides different kinds of logging functionality.
 Like logError/logInfo/logRefactor/logDebug.
 Important for Debugging.
+
+
+To be documented:
+
+`VariantSyncComposer`
+
+`AddVariantNature`
+
+`CreateVariantProject`
+
+`VariantNature`
+
+
