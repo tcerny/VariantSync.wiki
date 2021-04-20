@@ -89,14 +89,6 @@ Workspace Events get processed.
 
 
 
-Wichtige Fuktionen:
-...
-
-
-
-
-
-
 
 
 
