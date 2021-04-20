@@ -4,8 +4,7 @@ AddVariantNature
 CreateVariantProject
 VariantNature
 
-`DiffException`:
-Gets thrown inside of DefaultDeltaFactory.
+
 
 `ProjectNotFoundException`:
 Gets thrown inside of `FeatureContexteManager` or `FeatureContextWizard`, when there is no Active `ConfigurationProject`. 
