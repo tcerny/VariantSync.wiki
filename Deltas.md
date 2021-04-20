@@ -11,7 +11,3 @@ Deltas get created in the `DefaultDeltaFactory`, with the help of github.difflib
 `DefaultDeltaFactory` gets used inside of the class `ResourceChangeHandler`. Inside of the methods `handleAdd\Change\RemoveResources`. Demonstrated in  changePropagation.
 There is one `DefaultDeltaFactory` per File.
 `DiffException` gets thrown inside of `DefaultDeltaFactory`.
-
-
-
-Why does `DeltaFactoryManager` inherit from an Extension Loader?
