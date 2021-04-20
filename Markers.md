@@ -1,6 +1,6 @@
 `IVariantSyncMarker` -> `AMarkerInformation`
 
-`IMarkerHanlder` -> `AMarkerHandler` -> `DefaultMarkerHandler`
+`IMarkerHandler` -> `AMarkerHandler` -> `DefaultMarkerHandler`
 
 `CodeMappingManager`{ `SourceFiles` { `CodeMapping` { `IVariantSyncMarker` } } }
 
