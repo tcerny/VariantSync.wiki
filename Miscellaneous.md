@@ -3,11 +3,7 @@ VariantSyncComposer
 AddVariantNature
 CreateVariantProject
 VariantNature
-
-
-
-`ProjectNotFoundException`:
-Gets thrown inside of `FeatureContexteManager` or `FeatureContextWizard`, when there is no Active `ConfigurationProject`. 
+ 
 
 
 PerspectiveFactory:
