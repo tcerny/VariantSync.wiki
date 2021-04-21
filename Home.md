@@ -66,3 +66,5 @@ The class names can be entered in the search bar in the top left. Then search "I
 The results will look like this.
 
 ![](images/searchResult.PNG)
+
+Every class should have at least one entry
