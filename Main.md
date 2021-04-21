@@ -1,6 +1,6 @@
 VariantSync documentation:
 
-The documentation differentiates between the main datastructure, the view, events and interfaces (so far). The rest is blue.
+The documentation differentiates between the main datastructure, the view, events and interfaces. The rest is blue.
 
 ![legend of documentation pictures](images/legende.PNG)
 
