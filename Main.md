@@ -74,7 +74,6 @@ To do so, they all implement the `ISaveableManager`. XML operation are done by t
 Events can be differentiated into two types.
 
 `VariantSyncEvents`:
-
 The mechanism to propagate `VariantSyncEvents`  works as follows.
 `VariantSyncPlugin` has a List of `IEventListeners` and a method fireEvent(VariantSyncEvent event).
 A class can create a VariantSyncEvent element, containing a reference to itself, an EventType and two Objects relevant to the Event.
@@ -83,8 +82,7 @@ So `VariantSyncPlugin` functions as a central class which Broadcast all of the `
 What Type of Event gets fired and listened for by which class can be viewed in the Event Page. 
 
 
-`FeatureIDEEvents`
-
+`FeatureIDEEvents`:
 `FeatureIDEEvents` only gets processed in the `ConfigurationProjectManager`, since it implements the FeatureIDE EventListener.
 It processes the Events thrwon, when the FeatureIDEProject gets edited.
 
