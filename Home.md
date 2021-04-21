@@ -25,12 +25,12 @@ VariantSync uses the FeatureIDE Library to represent Features inside of the diff
 ### Views:
 The views that can be seen in the examples are the following:
  
-TargetFocus, SourceFocus ResourceChanges, are tabs inside of the eclipse workspace. 
+`TargetFocus`, `SourceFocus`, `ResourceChanges` are tabs inside of the eclipse workspace. 
 
-FeatureContext, can be seen when the button with the FeatueIDE logo inside of the control panel gets pressed.
+`FeatureContext`, can be seen when the button with the FeatueIDE logo inside of the control panel gets pressed.
 Then a window pops up with the title Feature Context Manager.
 
-PartAdapter (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
+`PartAdapter` (can not be seen directly). Creates and updates the VariantSync markers inside of the editor.
 
 Inside of the `view.Context` package :
 
@@ -45,9 +45,9 @@ The `DynamicContextPopupItems` creates the ability to map features with a right 
 
 - A File in the workspace is represented by the eclipse class `IFile`.
 
-- A Project in the workspace is represented by the eclipse class IProject.
+- A Project in the workspace is represented by the eclipse class `IProject`.
 
-- A FeatureIDEProject  is represented by FeatureIDE the class as IFeatureProject.
+- A FeatureIDEProject  is represented by FeatureIDE the class as `IFeatureProject`.
 
 # Build this project
 
