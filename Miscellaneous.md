@@ -21,7 +21,7 @@ Like logError/logInfo/logRefactor/logDebug.
 Important for Debugging.
 
 
-To be documented:
+# To be documented:
 
 `VariantSyncComposer`
 
